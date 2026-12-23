@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric • Portfolio</title>
+  <link rel="stylesheet" href="intro.css">
+  <link rel="stylesheet" href="cursor.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="config.js"></script>
+  <script defer src="portfolio.js"></script>
+  <script defer src="stars.js"></script>
+</head>
+<body>
+  <div id="splash" aria-hidden="true">
+    <img id="intro" src="assets/discord-glitch.png" alt="" fetchpriority="high">
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="cool-cut">
+        <path d="M120 138Q128 86 192 59L216 47 216 53Q236 54 254 65L247 55Q258 59 262 73L273 77Q299 60 319 85C410 100 426 227 339 243Q275 259 277 281Q286 278 291 303Q308 294 320 365Q334 368 336 391Q354 394 342 459Q379 466 373 492Q307 505 231 489Q234 470 267 468L274 460Q234 458 221 425Q189 434 162 427Q167 414 179 415L205 413 211 407Q203 390 210 352L126 350Q119 365 101 362Q79 361 89 332Q59 312 83 289L96 286Q123 266 129 302Q145 291 173 298L230 296 236 282Q232 267 181 261Q160 302 119 266Q104 254 96 208Q88 237 75 224Q70 216 102 173Z"/>
+      </clipPath>
+      <symbol id="cool-dog" viewBox="65 38 340 470">
+        <image href="assets/snoopy-cool.jpg" width="496" height="536" clip-path="url(#cool-cut)"/>
+      </symbol>
+    </defs>
+  </svg>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html"><img id="photo" alt=""><span data-name></span></a>
+      <nav aria-label="Portfolio">
+        <a href="#about">About</a><a href="#create">Content</a>
+        <a href="#history">History</a><a href="#social">Socials</a>
+      </nav>
+      <div class="actions">
+        <audio id="soundtrack" loop></audio>
+        <button id="music-toggle" type="button" aria-label="Putar musik">▶</button>
+        <a class="back" href="index.html">← Home</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="about">
+      <h2 class="label">about me</h2>
+      <figure>
+        <svg class="hero" viewBox="150 217 395 555" role="img" aria-label="Snoopy bersyal merah melambaikan tangan">
+          <defs>
+            <clipPath id="winter-cut">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M193 325Q211 235 295 232Q324 233 351 244L362 240 358 248Q388 267 424 259C531 245 574 390 456 416Q399 437 402 475Q421 469 420 502L447 545Q499 615 438 661L442 704Q514 698 520 737Q503 745 459 744Q435 764 289 748Q291 724 339 716L350 673 325 657Q283 689 241 671L257 645Q277 650 308 642L316 635Q292 620 313 604L306 598 298 608 265 590Q280 573 294 541L329 500Q325 487 339 489Q332 460 267 456Q253 521 192 483Q142 444 193 325ZM389 678L386 711 405 712 409 673Z"/>
+            </clipPath>
+            <clipPath id="paw-cut">
+              <path d="M417 503Q452 489 468 466Q443 459 458 443Q466 435 480 451Q474 421 490 421Q508 418 501 446Q514 420 526 440Q530 452 511 457Q534 453 530 471L522 472Q535 500 505 486Q492 515 445 548Z"/>
+            </clipPath>
+          </defs>
+          <path fill="#fafafa" d="M410 508L437 505L454 534L440 545L417 547Z"/>
+          <image class="paw" href="assets/snoopy-winter.jpg" width="736" height="1008" clip-path="url(#paw-cut)"/>
+          <image href="assets/snoopy-winter.jpg" width="736" height="1008" clip-path="url(#winter-cut)"/>
+        </svg>
+        <figcaption>Creator</figcaption>
+      </figure>
+      <div>
+        <h1><span>Hello,</span> <span>I'm</span> <span data-name></span>!</h1>
+        <p id="bio"></p>
+        <p>Aku suka musik dan Bermain Game. Di waktu luang, aku mengelola <strong>komunitas Discord</strong> untuk ngobrol dan berbagi lagu bersama teman-teman.</p>
+        <div class="tags"><span>Discord</span><span>Community</span><span>Music</span></div>
+      </div>
+    </section>
+    <section id="create">
+      <div class="label">what i do</div>
+      <h2>What I Create</h2>
+      <div class="project">
+        <svg class="cool" viewBox="0 0 340 470" aria-hidden="true"><use href="#cool-dog"/></svg>
+        <article>
+          <h3>Discord Servers</h3>
+          <p>Aku mengelola komunitas Discord untuk kenalan, berbagi lagu favorit, dan ngobrol bareng teman-teman. Pilih salah satu banner di bawah untuk membuka undangan servernya.</p>
+        </article>
+        <div class="preview">Featured Preview</div>
+        <div class="servers">
+          <a class="server-preview" href="https://discord.gg/MmaebGwGQ" target="_blank" rel="noopener noreferrer">
+            <img src="assets/10301.gif" alt="Gabung server Discord pertama, banner merah">
+          </a>
+          <a class="server-preview" href="https://discord.gg/ravenville" target="_blank" rel="noopener noreferrer">
+            <img src="assets/ravenville.png" alt="Gabung Discord Ravenville">
+          </a>
+          <a class="server-preview" href="https://discord.gg/v4cdqbbaT" target="_blank" rel="noopener noreferrer">
+            <img src="assets/savoir.gif" alt="Gabung Discord Savoir">
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="history">
+      <div class="label">my journey</div>
+      <h2>History</h2>
+      <ol id="timeline" tabindex="0" aria-label="History"></ol>
+    </section>
+    <section id="social">
+      <div class="label">find me on</div>
+      <h2>Connect &amp; Follow</h2>
+      <div class="links">
+        <a data-key="discord"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 4Q7 3 9 3l.7 1.4q2.3-.4 4.6 0L15 3q2 0 4 1 4.5 6 4 13.6-2 1.8-6 3.1l-1.3-2.1 2.4-1.2-.6-.5q-5.5 2.5-11 0l-.6.5 2.4 1.2L7 20.7q-4-1.3-6-3.1Q.5 10 5 4M6 12.4a2.1 2.4 0 1 0 4.2 0 2.1 2.4 0 1 0-4.2 0m7.8 0a2.1 2.4 0 1 0 4.2 0 2.1 2.4 0 1 0-4.2 0"/></svg>Discord ↗</a>
+        <a data-key="instagram"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><g fill="none"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/></g><circle cx="18" cy="6" r=".5"/></svg>Instagram ↗</a>
+        <a data-key="spotify"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="M5 9q8-2.6 14 1m-13 3q6-2 12 .9m-11 2.7q5-1.5 10 .7" fill="none" stroke="#84dca2" stroke-width="2" stroke-linecap="round"/></svg>Spotify ↗</a>
+      </div>
+    </section>
+  </main>
+  <script src="cursor.js"></script>
+</body>
+</html>

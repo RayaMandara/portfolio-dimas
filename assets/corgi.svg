@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+ <g id="half">
+  <path fill="#bc6234" d="M100 31H68V21H54V10H44V4H25v10H15v49h7v17h-7v28h12v11h18v14H34v24h10v13h10v15h-9v12h55Z"/>
+  <path fill="#f3a355" d="M100 31H68V21H54V10H44V4H25v10H15v40h7v20h6v11h-7v17h13v9h66Z"/>
+  <path fill="#753c30" d="M26 19h14v7h9v10h9v9H46v8H36v9H26Z"/>
+  <path fill="#f58d83" d="M32 32h9v8h6v4H36v8h-4Z"/>
+  <path fill="#fff5df" d="M100 31h-7v19h-6v22H76v10H55v-6H42v9H28v15h10v9h18v7h25v8h19Z"/>
+  <path fill="#19141a" d="M59 58h14v19H59zM100 81H87v8h6v5h7zM100 94h-5v5H83v-5h-5v10h17v-4h5Z"/>
+  <path fill="white" d="M60 59h6v6h-6z"/>
+  <path fill="#fff5df" d="M76 116h24v69H67v-11H55v-19h-9v-23h17v-9h13ZM46 185h12v-7h22v7h7v12H46Z"/>
+  <path fill="#d4bda8" d="M43 140h10v-8h16v29H48v-6h-5Z"/>
+  <path fill="#fff5df" d="M43 134h10v-8h16v28H48v-6h-5Z"/>
+ </g>
+</defs>
+<use href="#half"/><use href="#half" transform="translate(200) scale(-1 1)"/>
+</svg>

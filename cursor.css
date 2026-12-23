@@ -1,0 +1,24 @@
+html.with-snoopy,html.with-snoopy *{cursor:none!important}
+#snoopy-pointer{
+  position:fixed;top:0;left:0;z-index:9999;pointer-events:none;
+  width:42px;height:38px;visibility:hidden;
+  filter:drop-shadow(0 1px 2px #000a);
+}
+.with-snoopy #snoopy-pointer{visibility:visible}
+#snoopy-pointer::before{
+  content:'';position:absolute;inset:0;
+  background:white;clip-path:polygon(0 0,13px 6px,7px 8px,5px 14px);
+}
+#snoopy-pointer svg{
+  position:absolute;left:6px;top:7px;width:36px;height:29px;
+  filter:drop-shadow(0 0 1px white);
+}
+@media(prefers-reduced-motion:no-preference){
+  #snoopy-pointer svg{animation:nod 2s ease-in-out infinite;transition:scale .16s,rotate .18s}
+  #snoopy-pointer.active svg{scale:1.13;rotate:-12deg}
+  #snoopy-pointer.pressed svg{scale:.83;rotate:10deg}
+  @keyframes nod{
+    0%,100%{transform:translateY(1px) rotate(-4deg)}
+    50%{transform:translateY(-2px) rotate(5deg)}
+  }
+}

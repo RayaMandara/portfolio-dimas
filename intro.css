@@ -1,0 +1,14 @@
+#welcome,#intro{width:min(270px,58vw);aspect-ratio:3/2;mix-blend-mode:screen}
+#welcome{margin-bottom:32px;animation:reveal 1.8s both,glitch 3.6s .25s infinite}
+#intro{position:fixed;inset:0;margin:auto;animation:reveal 1s both,glitch 1.2s .15s,collapse .4s 1.3s forwards}
+@keyframes reveal{
+  from{transform:scale(1.2,.04);opacity:.3}
+  22%{transform:scale(.9,1.1);opacity:1}
+  45%,to{transform:none}
+}
+@keyframes glitch{
+  0%,4%,10%,16%,24%,100%{translate:0;clip-path:inset(0);filter:none}
+  3%,15%{translate:-14px;clip-path:polygon(0 0,100% 0,100% 38%,0 38%,0 44%,100% 44%,100% 100%,0 100%);filter:drop-shadow(16px 0 cyan)}
+  8%,23%{translate:10px;clip-path:polygon(0 0,100% 0,100% 61%,0 61%,0 68%,100% 68%,100% 100%,0 100%);filter:drop-shadow(-12px 0 magenta)}
+}
+@keyframes collapse{to{transform:scale(1.8,.02);opacity:0;filter:blur(6px)}}

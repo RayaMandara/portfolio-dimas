@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380">
+<rect width="680" height="380" fill="#11121b"/>
+<rect x="72" width="194" height="380" fill="#21222d"/>
+<rect x="266" width="414" height="380" fill="#30313f"/>
+<circle cx="36" cy="36" r="25" fill="#5865f2"/>
+<path fill="white" d="M20 43q0-10 6-16l6-2 1 2h6l1-2 6 2q6 7 6 16l-8 4-2-4H30l-2 4Z"/>
+<g fill="#5865f2"><circle cx="31" cy="36" r="3"/><circle cx="41" cy="36" r="3"/></g>
+<rect x="10" y="81" width="52" height="52" rx="16" fill="#ffda68"/>
+<rect y="87" width="4" height="40" fill="white"/>
+<g font-family="Segoe UI,sans-serif" fill="white">
+<text x="24" y="117" font-size="32" fill="#13141a">✦</text>
+<path stroke="#151520" stroke-width="2" d="M72 58H680"/>
+<rect x="80" y="106" width="178" height="39" rx="6" fill="#404254"/>
+<g font-size="19" font-weight="bold">
+<text x="90" y="36">Community</text><text x="289" y="36">#  welcome</text>
+<text x="96" y="132">#  welcome</text>
+</g>
+<g fill="#bfc2d3" font-size="17">
+<text x="90" y="93" font-size="13">⌄  START HERE</text>
+<text x="96" y="173">#  rules</text>
+<text x="90" y="228" font-size="13">⌄  LOUNGE</text>
+<text x="96" y="265">#  general</text><text x="96" y="304">#  music</text><text x="96" y="342">♫  Voice chat</text>
+</g>
+<rect x="288" y="84" width="370" height="153" rx="14" fill="#6761dd"/>
+<circle cx="591" cy="159" r="48" fill="#ffda68"/>
+<path d="M532 237l20-44h79l21 44" fill="#ff574a" stroke="#151520" stroke-width="4"/>
+<path d="M544 212h95" stroke="#151520" stroke-width="3"/>
+<text x="311" y="170" font-size="39" font-weight="900">Welcome!</text>
+<text x="318" y="129" font-size="22">✦</text>
+<circle cx="306" cy="278" r="18" fill="#ffda68"/>
+<text x="338" y="274" fill="#ffda68" font-weight="bold">Admin</text>
+<text x="338" y="298">Halo, selamat datang!</text>
+<rect x="288" y="319" width="370" height="42" rx="9" fill="#44465a"/>
+<text x="303" y="346" fill="#c3c5d8">⊕  Message #welcome</text>
+</g></svg>
