@@ -8,7 +8,7 @@
 html{scroll-padding-top:100px;color-scheme:dark}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;color:#f6f6fb;background:#050508;font:clamp(16px,1.12vw,20px)/1.8 'Segoe UI',sans-serif}
-#stars{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
 header{position:sticky;top:0;background:#050508f5;border-bottom:1px solid #ffffff12;z-index:2}
 .bar,main{width:min(1600px,87%);margin:auto}
 .bar,nav,.brand,.tags{display:flex;align-items:center;gap:12px}
@@ -31,15 +31,12 @@ section{padding:6vw 0 10vw}
 #about{display:grid;grid-template-columns:31% 1fr;align-content:center;align-items:center;column-gap:5%;min-height:calc(100svh - 68px);padding:6vh 0}
 .label{letter-spacing:.3em;text-transform:lowercase;color:#c5c5ce;margin:0 0 1.3vw;grid-column:1/-1}
 figure{margin:0;position:relative;isolation:isolate}
-figure::before,figure::after{content:'';position:absolute;pointer-events:none;z-index:-1}
+figure::before{content:'';position:absolute;pointer-events:none;z-index:-1}
 figure::before{inset:-10% -5% 10%;background:radial-gradient(ellipse,#a2b9ff26,transparent 68%)}
-figure::after{width:88%;aspect-ratio:1;left:6%;top:-6%;border-radius:50%;background:radial-gradient(circle at 50% 1%,white 1px,#b3caff60 2px,transparent 4px),radial-gradient(circle at 8% 73%,white 1px,transparent 3px),radial-gradient(circle at 88% 81%,#ebf1ff 1px,transparent 3px)}
 @media(prefers-reduced-motion:no-preference){
   figure::before{animation:glow 3.5s ease-in-out infinite alternate}
-  figure::after{animation:orbit 24s linear infinite}
 }
 @keyframes glow{from{opacity:.3}to{opacity:1}}
-@keyframes orbit{to{transform:rotate(1turn)}}
 .hero{width:70%;margin:auto;display:block;overflow:visible}
 @media(prefers-reduced-motion:no-preference){
   .hero,.project .cool{animation:float-dog 4s ease-in-out infinite;transition:scale .35s}
@@ -56,6 +53,7 @@ figure::after{width:88%;aspect-ratio:1;left:6%;top:-6%;border-radius:50%;backgro
 figcaption{margin:3vw 0 0 auto;width:max-content;background:white;color:#08080a;padding:5px 16px;text-transform:none}
 h1,h2,h3{margin:0}
 h1{font-size:clamp(38px,3vw,60px);margin-bottom:1.5vw;overflow-wrap:anywhere}
+#about > div{background:radial-gradient(ellipse closest-side,#050508d9,transparent);background-size:160% 180%;background-position:center}
 #about h1{display:grid}
 #about h1::before{content:attr(aria-label);visibility:hidden}
 #about h1::before,#about h1 span{grid-area:1/1}
