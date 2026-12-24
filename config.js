@@ -1,6 +1,6 @@
 const profile = {
   name: "Ericvn",
-  bio: "Mengejar gelar S1",
+  bio: "Mengejar mimpi One Piece tamat",
   quotes: ["Aku akan menjadi balon yang tinggal empat, agar kau pegang erat-erat", "Do justly. Love mercy. Walk humbly.", "LUV - LANY"],
   status: "online",
   photo: "assets/profile.jpg",
